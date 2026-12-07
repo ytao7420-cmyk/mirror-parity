@@ -1,0 +1,76 @@
+{
+  "contribution_type": 52,
+  "portal": "https://portal.genlayer.foundation/submit-contribution/",
+  "ready_to_paste": {
+    "project_name": "MirrorParity",
+    "main_tag": "Intelligent Contracts",
+    "main_tag_note": "Best available topical label. Confirm the Portal dropdown before submitting; do not invent a missing option.",
+    "intro": "A Studionet contract: validators fetch two official pages and settle whether they agree on a fact. The stored verdict is that consensus result, not a hash check.",
+    "description": "MirrorParity settles whether two official public mirrors agree on a frozen factual statement on GenLayer.\n\nA case freezes a fact and two https pages. Validators render both pages, decide, and agree through gl.eq_principle.prompt_comparative. The contract stores only the agreed EQUIVALENT, DIVERGENT, or UNCLEAR verdict. It does not map hosts or paths to an outcome.\n\nStudionet 61999 contract 0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5. Deploy 0x0c94b7aa7c1aaa51635eb010cc7ec163430ab7caf6d974d3eb4d640bb24f98e3: FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nLive read-back: mp-1 SETTLED EQUIVALENT (0xb371880eb76811fd12126b4f6505621341f9f11c8b7910ca769a7320084f566d). mp-2 SETTLED DIVERGENT (0x462d4db7559468d678b6efe7d7d2215d52c5ac3e75fb56083974ad6fc8797541). Both writes FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nNot authenticity proof. Repo ytao7420-cmyk/mirror-parity.",
+    "website": "https://explorer-studio.genlayer.com/address/0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5",
+    "github_repository": "https://github.com/ytao7420-cmyk/mirror-parity",
+    "how_to_steps": "1. Open https://explorer-studio.genlayer.com/address/0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5 and confirm chain 61999.\n2. Confirm deploy 0x0c94b7aa7c1aaa51635eb010cc7ec163430ab7caf6d974d3eb4d640bb24f98e3 is FINALIZED / MAJORITY_AGREE.\n3. Confirm consensus writes 0xb371880eb76811fd12126b4f6505621341f9f11c8b7910ca769a7320084f566d (EQUIVALENT) and 0x462d4db7559468d678b6efe7d7d2215d52c5ac3e75fb56083974ad6fc8797541 (DIVERGENT) are FINALIZED / MAJORITY_AGREE.\n4. Open https://github.com/ytao7420-cmyk/mirror-parity and read contracts/mirror_parity.py: adjudicate uses web.render, exec_prompt, and prompt_comparative; the stored verdict comes from that agreed JSON.\n5. Reproduce tests: python3 -m unittest discover -s tests -p 'test_*.py' -v.",
+    "expected_verification_results": "get_case shows mp-1 SETTLED EQUIVALENT and mp-2 SETTLED DIVERGENT from Studionet read-back. Both adjudicate transactions are FINALIZED with MAJORITY_AGREE and leader SUCCESS. The contract source has no hostname matrix.",
+    "contract_explorer": "https://explorer-studio.genlayer.com/address/0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5"
+  },
+  "character_counts": {
+    "intro": {
+      "chars": 161,
+      "limit": 180,
+      "remaining": 19,
+      "within_limit": true
+    },
+    "description": {
+      "chars": 872,
+      "limit": 1000,
+      "remaining": 128,
+      "within_limit": true
+    },
+    "expected_verification_results": {
+      "chars": 218,
+      "limit": 500,
+      "remaining": 282,
+      "within_limit": true
+    }
+  },
+  "evidence": [
+    {
+      "kind": "GitHub Repository",
+      "url": "https://github.com/ytao7420-cmyk/mirror-parity"
+    },
+    {
+      "kind": "Contract explorer",
+      "url": "https://explorer-studio.genlayer.com/address/0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5"
+    }
+  ],
+  "onchain": {
+    "address": "0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5",
+    "deployTx": "0x0c94b7aa7c1aaa51635eb010cc7ec163430ab7caf6d974d3eb4d640bb24f98e3",
+    "cases": [
+      {
+        "id": "mp-1",
+        "openTx": "0x62aeaebaa43165eecbec175f62f3c21449aa4a03a6aa8a5547b99ccd5ce25de5",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0xb371880eb76811fd12126b4f6505621341f9f11c8b7910ca769a7320084f566d",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "EQUIVALENT",
+        "rationale": "Both pages reproduce the same short MIT license text: a broad permissive grant of rights, conditioned only on keeping the copyright and permission notice, plus a warranty disclaimer. The SPDX page adds only minor omittable text such as \"(including the next paragraph)\", which does not change the read"
+      },
+      {
+        "id": "mp-2",
+        "openTx": "0xd86f516ab0985f6eceb44e96afab9189d36bc6a9275896deaac8a2cff4c3a65b",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x462d4db7559468d678b6efe7d7d2215d52c5ac3e75fb56083974ad6fc8797541",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "DIVERGENT",
+        "rationale": "The left page presents the MIT License, granting broad permissions subject to notice preservation, while the right presents GPL-3.0-only copyleft terms. They therefore do not describe an identical GPL-3.0 grant without MIT-style permissive terms."
+      }
+    ]
+  },
+  "warnings": [
+    "Do not modify or resubmit Witnessboard, ReleaseProof, or git-escrow-court.",
+    "Confirm the GitHub repository is public on master/main before submitting."
+  ]
+}
