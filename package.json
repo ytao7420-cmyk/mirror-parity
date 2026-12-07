@@ -1,0 +1,10 @@
+{
+  "name": "mirror-parity",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GenLayer Studionet contract that settles whether two official mirrors agree on a fact.",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -p 'test_*.py' -v",
+    "test:contract": "python3 -m unittest discover -s tests -p 'test_*.py' -v"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "project": "MirrorParity",
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "contractAddress": "0xfec89d6C5bc7C301B8e9586eC3cE77A174389AF5",
+  "deploymentTx": "0x0c94b7aa7c1aaa51635eb010cc7ec163430ab7caf6d974d3eb4d640bb24f98e3",
+  "deploymentStatus": {
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "leader_execution_result": "SUCCESS"
+  },
+  "deployer": "0xcd1DabF73cC80EDeE8BA664c34A5d636b6e407f9",
+  "contractSourceSha256": "6b347b65a2420b4b96dc84753deacef46b5cc8987caa6251479223356539e2c3",
+  "verifiedAt": "2026-12-07 14:36:53 (Asia/Shanghai, UTC+8)",
+  "urlField": null,
+  "claimField": "fact",
+  "cases": [
+    {
+      "id": "mp-1",
+      "openTx": "0x62aeaebaa43165eecbec175f62f3c21449aa4a03a6aa8a5547b99ccd5ce25de5",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0xb371880eb76811fd12126b4f6505621341f9f11c8b7910ca769a7320084f566d",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "EQUIVALENT",
+      "rationale": "Both pages reproduce the same short MIT license text: a broad permissive grant of rights, conditioned only on keeping the copyright and permission notice, plus a warranty disclaimer. The SPDX page adds only minor omittable text such as \"(including the next paragraph)\", which does not change the read"
+    },
+    {
+      "id": "mp-2",
+      "openTx": "0xd86f516ab0985f6eceb44e96afab9189d36bc6a9275896deaac8a2cff4c3a65b",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x462d4db7559468d678b6efe7d7d2215d52c5ac3e75fb56083974ad6fc8797541",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "DIVERGENT",
+      "rationale": "The left page presents the MIT License, granting broad permissions subject to notice preservation, while the right presents GPL-3.0-only copyleft terms. They therefore do not describe an identical GPL-3.0 grant without MIT-style permissive terms."
+    }
+  ]
+}
